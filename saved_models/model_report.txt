@@ -1,0 +1,44 @@
+Phishing Detection Model Report
+===============================
+
+Random Forest Results
+---------------------
+Accuracy: 0.9740
+
+Confusion Matrix:
+[[978  22]
+ [ 30 970]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.98      0.97      1000
+           1       0.98      0.97      0.97      1000
+
+    accuracy                           0.97      2000
+   macro avg       0.97      0.97      0.97      2000
+weighted avg       0.97      0.97      0.97      2000
+
+
+
+XGBoost Results
+----------------
+Accuracy: 0.9700
+
+Confusion Matrix:
+[[967  33]
+ [ 27 973]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.97      0.97      1000
+           1       0.97      0.97      0.97      1000
+
+    accuracy                           0.97      2000
+   macro avg       0.97      0.97      0.97      2000
+weighted avg       0.97      0.97      0.97      2000
+
+
+Feature importance chart: results/feature_importance.png
+Saved model file: saved_models/phishing_xgboost_model.pkl
